@@ -1,6 +1,14 @@
-# Awesome-Virtualization-Infrastructure-Integration
+![Awesome Virtualization Infrastructure Integration Banner](assets/banner.svg)
 
-## Top Virtualization Infrastructure Integration Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🖥️ Awesome-Virtualization-Infrastructure-Integration
+
+## 🚀 Top Virtualization Infrastructure Integration Ecosystem
 
 
 
@@ -40,61 +48,23 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
 
+The global virtualization, hypervisor backup, and disaster recovery software market is estimated at **$15B–$20B+ annually**, driven by hybrid-cloud adoption, ransomware resilience, and VMware-to-alternative hypervisor migrations. The sector is **moderately concentrated** in enterprise backup and observability (led by Veeam, Rubrik, Cohesity, Datadog, and Dynatrace), while open-source orchestration and backup tooling remains **fragmented** across hypervisor ecosystems.
 
+## ☁️ SaaS/Hosted Platforms
 
-- **[Veeam Backup & Replication](https://www.veeam.com/)**  
-
-  The de facto standard for VM backup across VMware vSphere, Hyper-V, Nutanix AHV, Proxmox, and RHV. Supports storage snapshot integration for accelerated backups, Instant VM Recovery with cross-hypervisor restore (VMware ↔ Hyper-V), and Nutanix AHV protection via Prism Central integration .
-
-
-
-- **[Nutanix](https://www.nutanix.com/)**  
-
-  Hyperconverged infrastructure platform with native AHV hypervisor and Prism management; third-party backup integration via Veeam, Rubrik, Cohesity, and Veritas NetBackup for AHV workload protection .
-
-
-
-- **[Rubrik](https://www.rubrik.com/)**  
-
-  Cloud data management platform with Live Mount for instant VM and database recovery from backup storage; supports VMware, Hyper-V, and Nutanix AHV workloads with SLA Domain policy automation and anomaly detection for ransomware recovery .
-
-
-
-- **[Cohesity](https://www.cohesity.com/)**  
-
-  Data protection platform with Instant Mass Restore leveraging SpanFS fully hydrated snapshots for parallel recovery of hundreds of VMs; supports VMware, Hyper-V, Nutanix AHV, and RHV with DataHawk threat intelligence .
-
-
-
-- **[Zerto (HPE)](https://www.zerto.com/)**  
-
-  Continuous data protection (CDP) and disaster recovery platform with journal-based recovery points seconds apart, cross-hypervisor replication between VMware vSphere and Microsoft Hyper-V with automatic VM conversion, and RPOs measured in seconds .
-
-
-
-- **[Morpheus Data (HPE)](https://www.morpheusdata.com/)**  
-
-  Multi-cloud orchestration platform with full lifecycle management for VMware vCenter (Tier 1) and core provisioning for Hyper-V (Tier 2). Supports provisioning, discovery, Veeam integration for Hyper-V, and Distributed Workers for proxying vCenter and SCVMM/Hyper-V traffic across network zones .
-
-
-
-- **[Dynatrace](https://www.dynatrace.com/)**  
-
-  Observability platform with automatic discovery of VMware, Hyper-V, and container environments; maps virtualization health to application performance. Not a backup or DR tool—listed for monitoring integration completeness.
-
-
-
-- **[Datadog](https://www.datadoghq.com/)**  
-
-  Observability platform with ESXi and vSphere integrations for hypervisor metrics; correlates virtualization telemetry with application and infrastructure data. Not a backup or DR tool.
-
-
-
-- **[SolarWinds](https://www.solarwinds.com/)**  
-
-  Virtualization Manager (VMAN) for VMware, Hyper-V, and Nutanix AHV monitoring with capacity planning; not a backup or orchestration platform but often deployed alongside Veeam or Rubrik.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Datadog](https://www.datadoghq.com/)** | Observability platform with ESXi and vSphere integrations for hypervisor metrics; correlates virtualization telemetry with application and infrastructure data. | **$15/host/month** (Infrastructure Pro, billed annually) | **Free forever** up to **5 hosts** with 1-day metric retention | **~$45B market cap** (~$2.68B annual revenue) |
+| **[Dynatrace](https://www.dynatrace.com/)** | Observability platform with automatic discovery of VMware, Hyper-V, and container environments; maps virtualization health to application performance. | **$0.08/hour** per 8 GiB host (Infrastructure Monitoring) | **15-day free trial** with full-platform access up to 100 hosts | **~$16B market cap** (~$1.65B annual revenue) |
+| **[Nutanix](https://www.nutanix.com/)** | Hyperconverged infrastructure platform with native AHV hypervisor and Prism management; integrates with Veeam, Rubrik, and Cohesity. | **~$3,000/node/year** (NCI Starter) | **Free forever** (Nutanix Community Edition) up to **4 nodes** | **~$16B market cap** (~$2.15B annual revenue) |
+| **[Veeam Backup & Replication](https://www.veeam.com/)** | De facto standard for VM backup across VMware vSphere, Hyper-V, Nutanix AHV, Proxmox, and RHV with Instant VM Recovery. | **$750/socket/year** or **~$15/VM/month** (Veeam Data Platform) | **Free forever** (Community Edition) up to **10 workloads** | **~$15B valuation** (~$1.7B ARR) |
+| **[Rubrik](https://www.rubrik.com/)** | Cloud data management platform with Live Mount for instant VM/database recovery across VMware, Hyper-V, and Nutanix AHV. | **~$50/VM/month** (Rubrik Security Cloud) | **30-day free trial** (guided cloud sandbox) | **~$12B market cap** (~$887M annual revenue) |
+| **[Cohesity](https://www.cohesity.com/)** | Data protection platform with Instant Mass Restore leveraging SpanFS snapshots for parallel recovery of hundreds of VMs. | **~$45/TB/month** (Cohesity DataProtect) | **30-day free trial** via Cohesity Helios | **~$7B valuation** (~$1.5B+ combined ARR) |
+| **[SolarWinds](https://www.solarwinds.com/)** | Virtualization Manager (VMAN) for VMware, Hyper-V, and Nutanix AHV monitoring with capacity planning. | **$1,995/year** (Virtualization Manager) | **30-day free trial** with full VMAN features | **~$2.4B market cap** (~$797M annual revenue) |
+| **[Zerto (HPE)](https://www.zerto.com/)** | Continuous data protection (CDP) and DR platform with journal-based recovery points seconds apart and cross-hypervisor replication. | **~$45/VM/month** (Zerto Enterprise Cloud) | **14-day hands-on lab** / **30-day evaluation** license | **~$375M** (HPE acquisition valuation) |
+| **[Morpheus Data (HPE)](https://www.morpheusdata.com/)** | Multi-cloud orchestration platform with full lifecycle management for VMware vCenter, Hyper-V, and Veeam integration. | **~$1,500/month** (for 50 workloads) | **30-day free trial** / Community Edition up to **10 instances** | **~$150M+** (estimated HPE acquisition valuation) |
 
 
 
@@ -102,27 +72,45 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-- **[Bareos](https://github.com/bareos/bareos)**  
+- **[KubeVirt](https://github.com/kubevirt/kubevirt)** [![GitHub stars](https://img.shields.io/github/stars/kubevirt/kubevirt?style=social&color=white)](https://github.com/kubevirt/kubevirt/stargazers)
 
-  Fully open-source (AGPLv3, no open-core restrictions) enterprise backup solution with native hypervisor plugins for **VMware vSphere, Hyper-V, and Proxmox VE**. Bareos 25 added a Hyper-V plugin using Resilient Change Tracking (RCT) for fast incremental backups and a Proxmox plugin for agentless guest backups. Supports disk, tape, and S3-compatible object storage with deduplication, encryption, and a WebUI for restore management .
-
-
-
-- **[Proxmox Backup Server (PBS)](https://www.proxmox.com/en/proxmox-backup-server)**  
-
-  Open-source (AGPLv3) backup appliance for Proxmox VE with incremental, deduplicated backups, client-side encryption, and integrity verification. Integrates natively with Proxmox VE as a storage target; **does not support VMware or Hyper-V** .
+  Virtualization API and runtime for Kubernetes that enables running and managing virtual machines alongside containers using standard Kubernetes primitives, live migration, and storage integration.
 
 
 
-- **[Apache CloudStack](https://github.com/apache/cloudstack)**  
+- **[Harvester](https://github.com/harvester/harvester)** [![GitHub stars](https://img.shields.io/github/stars/harvester/harvester?style=social&color=white)](https://github.com/harvester/harvester/stargazers)
+
+  Open-source hyperconverged infrastructure (HCI) solution built on Kubernetes, KubeVirt, and Longhorn; provides integrated VM lifecycle management, distributed block storage, and backup/restore to S3 or NFS targets.
+
+
+
+- **[Apache CloudStack](https://github.com/apache/cloudstack)** [![GitHub stars](https://img.shields.io/github/stars/apache/cloudstack?style=social&color=white)](https://github.com/apache/cloudstack/stargazers)
 
   Open-source IaaS cloud platform with direct hypervisor drivers for KVM, VMware vSphere, XenServer/XCP-ng, and (via 4.23 extensions framework) Hyper-V and Proxmox. Provides full lifecycle VM management, live migration, and storage orchestration; not a backup product but an orchestration layer .
 
 
 
-- **[OpenNebula](https://github.com/OpenNebula/one)**  
+- **[OpenNebula](https://github.com/OpenNebula/one)** [![GitHub stars](https://img.shields.io/github/stars/OpenNebula/one?style=social&color=white)](https://github.com/OpenNebula/one/stargazers)
 
   Lightweight open-source cloud management platform with KVM and LXC drivers; VMware vCenter driver was **removed** in version 7.4. Provides VM lifecycle management and multi-tenancy with a smaller operational footprint than CloudStack, but narrower hypervisor coverage .
+
+
+
+- **[Bareos](https://github.com/bareos/bareos)** [![GitHub stars](https://img.shields.io/github/stars/bareos/bareos?style=social&color=white)](https://github.com/bareos/bareos/stargazers)
+
+  Fully open-source (AGPLv3, no open-core restrictions) enterprise backup solution with native hypervisor plugins for **VMware vSphere, Hyper-V, and Proxmox VE**. Bareos 25 added a Hyper-V plugin using Resilient Change Tracking (RCT) for fast incremental backups and a Proxmox plugin for agentless guest backups. Supports disk, tape, and S3-compatible object storage with deduplication, encryption, and a WebUI for restore management .
+
+
+
+- **[Xen Orchestra](https://github.com/vatesfr/xen-orchestra)** [![GitHub stars](https://img.shields.io/github/stars/vatesfr/xen-orchestra?style=social&color=white)](https://github.com/vatesfr/xen-orchestra/stargazers)
+
+  Open-source web management, backup, and disaster recovery platform for XCP-ng and Citrix Hypervisor (XenServer), supporting delta backups, continuous replication, and multi-pool orchestration.
+
+
+
+- **[Proxmox Backup Server (PBS)](https://github.com/proxmox/proxmox-backup)** [![GitHub stars](https://img.shields.io/github/stars/proxmox/proxmox-backup?style=social&color=white)](https://github.com/proxmox/proxmox-backup/stargazers)
+
+  Open-source (AGPLv3) backup appliance for Proxmox VE with incremental, deduplicated backups, client-side encryption, and integrity verification. Integrates natively with Proxmox VE as a storage target; **does not support VMware or Hyper-V** .
 
 
 
@@ -140,7 +128,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -158,7 +146,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
@@ -173,6 +161,17 @@ Star the repo if you find it useful!
 - Licensing varies: **Bareos** is AGPLv3, **Proxmox Backup Server** is AGPLv3, **Apache CloudStack** is Apache-2.0. AGPL licensing may have implications for commercial redistribution.
 
 
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Virtualization-Infrastructure-Integration&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Virtualization-Infrastructure-Integration&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for checking out **Awesome-Virtualization-Infrastructure-Integration**! 🙏  
+If you find this curated list helpful, please consider **starring ⭐**, **forking 🍴**, and **sharing 📢** the repository with your network.
+
+☕ You can also support the maintainer by buying a coffee on the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007).
 
 ---
 
