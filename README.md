@@ -72,43 +72,43 @@ The global virtualization, hypervisor backup, and disaster recovery software mar
 
 
 
-- **[KubeVirt](https://github.com/kubevirt/kubevirt)** [![GitHub stars](https://img.shields.io/github/stars/kubevirt/kubevirt?style=social&color=white)](https://github.com/kubevirt/kubevirt/stargazers)
+- **[KubeVirt](https://github.com/kubevirt/kubevirt)** [![GitHub_Stars](https://img.shields.io/github/stars/kubevirt/kubevirt?style=social&color=white)](https://github.com/kubevirt/kubevirt/stargazers)
 
   Virtualization API and runtime for Kubernetes that enables running and managing virtual machines alongside containers using standard Kubernetes primitives, live migration, and storage integration.
 
 
 
-- **[Harvester](https://github.com/harvester/harvester)** [![GitHub stars](https://img.shields.io/github/stars/harvester/harvester?style=social&color=white)](https://github.com/harvester/harvester/stargazers)
+- **[Harvester](https://github.com/harvester/harvester)** [![GitHub_Stars](https://img.shields.io/github/stars/harvester/harvester?style=social&color=white)](https://github.com/harvester/harvester/stargazers)
 
   Open-source hyperconverged infrastructure (HCI) solution built on Kubernetes, KubeVirt, and Longhorn; provides integrated VM lifecycle management, distributed block storage, and backup/restore to S3 or NFS targets.
 
 
 
-- **[Apache CloudStack](https://github.com/apache/cloudstack)** [![GitHub stars](https://img.shields.io/github/stars/apache/cloudstack?style=social&color=white)](https://github.com/apache/cloudstack/stargazers)
+- **[Apache CloudStack](https://github.com/apache/cloudstack)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/cloudstack?style=social&color=white)](https://github.com/apache/cloudstack/stargazers)
 
   Open-source IaaS cloud platform with direct hypervisor drivers for KVM, VMware vSphere, XenServer/XCP-ng, and (via 4.23 extensions framework) Hyper-V and Proxmox. Provides full lifecycle VM management, live migration, and storage orchestration; not a backup product but an orchestration layer .
 
 
 
-- **[OpenNebula](https://github.com/OpenNebula/one)** [![GitHub stars](https://img.shields.io/github/stars/OpenNebula/one?style=social&color=white)](https://github.com/OpenNebula/one/stargazers)
+- **[OpenNebula](https://github.com/OpenNebula/one)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenNebula/one?style=social&color=white)](https://github.com/OpenNebula/one/stargazers)
 
   Lightweight open-source cloud management platform with KVM and LXC drivers; VMware vCenter driver was **removed** in version 7.4. Provides VM lifecycle management and multi-tenancy with a smaller operational footprint than CloudStack, but narrower hypervisor coverage .
 
 
 
-- **[Bareos](https://github.com/bareos/bareos)** [![GitHub stars](https://img.shields.io/github/stars/bareos/bareos?style=social&color=white)](https://github.com/bareos/bareos/stargazers)
+- **[Bareos](https://github.com/bareos/bareos)** [![GitHub_Stars](https://img.shields.io/github/stars/bareos/bareos?style=social&color=white)](https://github.com/bareos/bareos/stargazers)
 
   Fully open-source (AGPLv3, no open-core restrictions) enterprise backup solution with native hypervisor plugins for **VMware vSphere, Hyper-V, and Proxmox VE**. Bareos 25 added a Hyper-V plugin using Resilient Change Tracking (RCT) for fast incremental backups and a Proxmox plugin for agentless guest backups. Supports disk, tape, and S3-compatible object storage with deduplication, encryption, and a WebUI for restore management .
 
 
 
-- **[Xen Orchestra](https://github.com/vatesfr/xen-orchestra)** [![GitHub stars](https://img.shields.io/github/stars/vatesfr/xen-orchestra?style=social&color=white)](https://github.com/vatesfr/xen-orchestra/stargazers)
+- **[Xen Orchestra](https://github.com/vatesfr/xen-orchestra)** [![GitHub_Stars](https://img.shields.io/github/stars/vatesfr/xen-orchestra?style=social&color=white)](https://github.com/vatesfr/xen-orchestra/stargazers)
 
   Open-source web management, backup, and disaster recovery platform for XCP-ng and Citrix Hypervisor (XenServer), supporting delta backups, continuous replication, and multi-pool orchestration.
 
 
 
-- **[Proxmox Backup Server (PBS)](https://github.com/proxmox/proxmox-backup)** [![GitHub stars](https://img.shields.io/github/stars/proxmox/proxmox-backup?style=social&color=white)](https://github.com/proxmox/proxmox-backup/stargazers)
+- **[Proxmox Backup Server (PBS)](https://github.com/proxmox/proxmox-backup)** [![GitHub_Stars](https://img.shields.io/github/stars/proxmox/proxmox-backup?style=social&color=white)](https://github.com/proxmox/proxmox-backup/stargazers)
 
   Open-source (AGPLv3) backup appliance for Proxmox VE with incremental, deduplicated backups, client-side encryption, and integrity verification. Integrates natively with Proxmox VE as a storage target; **does not support VMware or Hyper-V** .
 
